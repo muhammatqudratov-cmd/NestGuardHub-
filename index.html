@@ -1,0 +1,141 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>NestGuard Hub – the device in 3D, then how a message travels</title>
+<meta name="claude:search" content="Two-step interactive walkthrough of the NestGuard Hub, a concept home safety gateway for children’s AI. Step 1 is a 3D exploded view with seven numbered parts you can rotate and open. Step 2 is an animated diagram of how a child’s question passes age check, filters, personal-data removal, the AI and an answer check. Dark navy scene with a glowing mint ring light.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{--bg:#0B1B3A;--fg:#F6F1E7;--mt:#2DD4BF;--mu:#a9b5cf;--card:#12264d;--hi:#1b3a73;--bd:#2b4a85;--cardx:rgba(18,38,77,.88);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html,body{height:100%;margin:0;background:var(--bg);color:var(--fg);font-family:Calibri,"Segoe UI",Arial,sans-serif}body{display:flex;flex-direction:column;overflow:hidden}
+#bar{flex:none;display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:10px 14px;border-bottom:1px solid var(--bd);background:#0a1733}#bar b{font-size:18px;margin-right:6px}
+#bar button{border:1px solid var(--bd);background:var(--card);color:var(--fg);border-radius:999px;padding:8px 14px;font:600 14px Calibri,Arial,sans-serif;cursor:pointer}#bar button.on{background:var(--mt);color:#06231f;border-color:var(--mt)}#bar .sp{flex:1}
+#v1,#v2{flex:1;min-height:0}#v2{overflow:auto}#v1{position:relative;overflow:hidden}
+#v1 canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+#v1 .h{position:absolute;left:20px;top:14px;pointer-events:none}#v1 .h b{font-size:26px}#v1 .h div{color:var(--mt);margin-top:2px;font-size:14px}
+#v1 .c{position:absolute;left:20px;bottom:16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+#v1 .c button{background:var(--mt);color:#06231f;border:0;border-radius:999px;padding:10px 18px;font:700 15px Calibri,Arial,sans-serif;cursor:pointer}#v1 .c label{font-size:14px;color:var(--mu)}
+#v1 .s{font-size:14px;color:var(--mu)}#v1 .s span{font-weight:700}
+#v1 .p{position:absolute;right:14px;top:14px;width:330px;max-height:calc(100% - 84px);overflow:auto;background:var(--cardx);border:1px solid var(--bd);border-radius:14px;padding:10px}
+#v1 .p ol{margin:0;padding:0;list-style:none}#v1 .p li{display:flex;gap:10px;padding:9px 8px;border-radius:10px;cursor:pointer}#v1 .p li.on{background:rgba(45,212,191,.16)}
+#v1 .p li b{flex:none;width:24px;height:24px;border-radius:50%;background:var(--mt);color:#06231f;text-align:center;line-height:24px;font-size:13px}#v1 .p strong{display:block;font-size:15px}#v1 .p em{font-style:normal;font-size:13px;color:var(--mu)}
+#v1 .d{position:absolute;left:0;top:0;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;border:2px solid #fff;background:rgba(11,27,58,.7);color:#fff;font:700 13px Calibri,Arial,sans-serif;cursor:pointer;padding:0}#v1 .d.on{background:var(--mt);color:#06231f}
+#v1 .n{position:absolute;left:20px;top:58px;font-size:12px;color:var(--mu);pointer-events:none}
+@media(max-width:760px){#v1 .p{left:10px;right:10px;top:auto;bottom:64px;width:auto;max-height:30vh}#v1 .c{bottom:10px}}
+#v2 .w{max-width:1040px;margin:0 auto;padding:22px 18px 40px}#v2 h1{margin:0;font-size:28px}#v2 .sub{color:var(--mt);margin:4px 0 16px}
+#v2 .tabs,#v2 .ctl{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}#v2 .tabs button,#v2 .ctl button{border:1px solid var(--bd);background:var(--card);color:var(--fg);border-radius:999px;padding:9px 16px;font:600 15px Calibri,Arial,sans-serif;cursor:pointer}#v2 .tabs button.on,#v2 .ctl .pri{background:var(--mt);color:#06231f;border-color:var(--mt)}
+#v2 .stage-wrap{position:relative}#v2 svg{width:100%;height:auto;display:block;background:#0e2147;border-radius:16px}
+#v2 svg text{fill:var(--fg);font-family:Calibri,Arial,sans-serif}#v2 .stage rect{fill:var(--card);stroke:var(--bd);stroke-width:2;transition:all .4s}#v2 .stage.on rect{fill:var(--hi);stroke:var(--mt);stroke-width:3.5}#v2 .stage{transition:opacity .4s}#v2 .off{opacity:.3}
+#v2 .lane{fill:none;stroke:#3d5f9f;stroke-width:3;stroke-dasharray:6 9;animation:fl 1.2s linear infinite}@keyframes fl{to{stroke-dashoffset:-30}}
+#v2 #pk{transition:transform .9s ease-in-out}#v2 #pk circle{transition:fill .4s}
+#v2 .bub{position:absolute;max-width:270px;transform:translate(-50%,-100%);background:var(--fg);color:#10224a;border-radius:12px;padding:8px 12px;font-size:14px;font-weight:600;transition:left .9s ease-in-out,top .9s ease-in-out;pointer-events:none;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+#v2 .bub.f{background:#ffd98a}#v2 .bub.b{background:#ffb3b3}
+#v2 .chip{display:inline-block;margin-left:8px;padding:3px 12px;border-radius:999px;font-weight:700;font-size:14px;color:#06231f;background:var(--mt)}
+#v2 .cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}@media(max-width:760px){#v2 .cols{grid-template-columns:1fr}}
+#v2 .box{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px 16px}#v2 .box h3{margin:0 0 8px;font-size:16px;color:var(--mt)}
+#v2 ol{margin:0;padding:0;list-style:none}#v2 li.st{padding:8px 10px;border-radius:10px;cursor:pointer;font-size:14px;color:var(--mu)}#v2 li.st.on{background:rgba(45,212,191,.16);color:var(--fg)}#v2 li.st b{color:var(--fg)}
+#v2 #det{font-size:16px;line-height:1.5}#v2 .note{color:var(--mu);font-size:13px;margin-top:14px}</style></head><body>
+<div id="bar"><b>NestGuard Hub</b><button id="t1" class="on">1 · The device in 3D</button><button id="t2">2 · How a message travels</button><span class="sp"></span><button id="bk">‹ Back</button><button id="nx0">Next ›</button></div>
+<div id="v1"><div class="h"><b>NestGuard Hub</b><div>Drag to rotate · scroll to zoom · tap a number</div></div><div class="n">Concept design, not a built product</div>
+<div class="p"><ol id="ls"></ol></div>
+<div class="c"><button id="ex">Explode</button><label><input type="checkbox" id="ar" checked> Auto-rotate</label><span class="s">Ring: <span id="st">Safe</span></span></div></div>
+<div id="v2" hidden><div class="w">
+<h1>How one message travels</h1><div class="sub">The NestGuard Hub checks the question before the AI sees it, and the answer before the child hears it.</div>
+<div class="tabs" id="tb"></div>
+<div class="stage-wrap"><svg id="sv" viewBox="0 0 1000 400"></svg><div class="bub" id="bb"></div></div>
+<div class="ctl"><button class="pri" id="pl">Pause</button><button id="pv">Back</button><button id="nx">Next</button><button id="rs">Restart</button><span>Ring status:<span class="chip" id="chip">Safe</span></span></div>
+<div class="cols"><div class="box"><h3>What is happening now</h3><div id="det"></div></div><div class="box"><h3>Steps</h3><ol id="ol"></ol></div></div>
+<div class="note">Concept simulation with example messages. Real filtering quality has to be measured with testing before any claim of safety.</div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script>(function(){
+const V=document.getElementById("v1"),T=THREE,r=new T.WebGLRenderer({antialias:true});r.setPixelRatio(Math.min(devicePixelRatio,2));r.shadowMap.enabled=true;V.appendChild(r.domElement);
+const sc=new T.Scene();sc.background=new T.Color(0x0B1B3A);const cam=new T.PerspectiveCamera(32,1,.1,60);
+sc.add(new T.HemisphereLight(0xbfd4ff,0x16264f,.95));const dl=new T.DirectionalLight(0xffffff,1.1);dl.position.set(-3,7,4);dl.castShadow=true;dl.shadow.mapSize.set(1024,1024);Object.assign(dl.shadow.camera,{left:-6,right:6,top:6,bottom:-6});sc.add(dl);
+const mk=(g,m,x=0,y=0,z=0)=>{const o=new T.Mesh(g,m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;return o};
+const M=(c,o={})=>new T.MeshStandardMaterial({color:c,roughness:.5,...o}),cream=()=>M(0xf5eee0,{roughness:.4});
+const gm=new T.MeshStandardMaterial({color:0x2dd4bf,emissive:0x2dd4bf,emissiveIntensity:1.4});
+const fl=mk(new T.CircleGeometry(7,64),M(0x16264f,{roughness:.9}),0,-.5,0);fl.rotation.x=-Math.PI/2;fl.castShadow=false;sc.add(fl);
+function lat(R,h,q){const p=[new T.Vector2(0,-h/2),new T.Vector2(R-q,-h/2)];for(let i=1;i<=8;i++){const a=-Math.PI/2+i/8*Math.PI/2;p.push(new T.Vector2(R-q+q*Math.cos(a),-h/2+q+q*Math.sin(a)))}for(let i=0;i<=8;i++){const a=i/8*Math.PI/2;p.push(new T.Vector2(R-q+q*Math.cos(a),h/2-q+q*Math.sin(a)))}p.push(new T.Vector2(0,h/2));return p}
+const P=[];function part(name,desc,o,d,build){const g=new T.Group();build(g);g.userData={o,d};sc.add(g);P.push({name,desc,g})}
+part("Top shell","Soft-touch cover with a window for the light ring. Cream, recycled bio-silicone.",[0,.03,0],[0,2.05,0],g=>{g.add(mk(new T.LatheGeometry(lat(1.15,.22,.1),96),cream()));const d=mk(new T.SphereGeometry(1,32,16),gm,0,.11,0);d.scale.set(.3,.05,.3);g.add(d)});
+part("Light ring","Shows status across the room: green = safe, amber = filtered, red = blocked.",[0,-.14,0],[0,1.45,0],g=>{const t=mk(new T.TorusGeometry(.82,.035,16,96),gm);t.rotation.x=Math.PI/2;g.add(t)});
+part("Compute board","A small on-device safety chip runs the filters here, so conversations are checked inside the home.",[0,-.25,0],[0,.95,0],g=>{g.add(mk(new T.CylinderGeometry(.9,.9,.04,48),M(0x0f5c4a)));g.add(mk(new T.BoxGeometry(.4,.07,.4),M(0x10182c),0,.05,0));g.add(mk(new T.BoxGeometry(.26,.012,.26),new T.MeshStandardMaterial({color:0x2dd4bf,emissive:0x2dd4bf,emissiveIntensity:1}),0,.09,0))});
+part("Network module","Wi-Fi 6 and Ethernet. Sits between the child’s devices and the internet.",[0,-.33,0],[0,.45,0],g=>{g.add(mk(new T.BoxGeometry(1.1,.05,.6),M(0x2b6cb0)));g.add(mk(new T.BoxGeometry(.2,.04,.2),M(0xd9b44a),.3,.04,0))});
+part("Base and vents","Recycled aluminum base with passive cooling vents. Rubber feet.",[0,-.43,0],[0,0,0],g=>g.add(mk(new T.LatheGeometry(lat(1.15,.14,.06),96),cream())));
+part("Privacy switch","A physical switch. When it is off, the Hub blocks all outgoing AI traffic from child devices.",[0,-.43,1.13],[0,0,.95],g=>g.add(mk(new T.BoxGeometry(.4,.12,.1),M(0xff7a59))));
+part("Ports","USB-C for power and one Ethernet port at the back.",[0,-.43,-1.12],[0,0,-.95],g=>{g.add(mk(new T.BoxGeometry(.22,.08,.08),M(0x10182c),-.18,0,0));g.add(mk(new T.BoxGeometry(.3,.1,.08),M(0x10182c),.2,0,0))});
+const ls=document.getElementById("ls"),dots=[];let sel=-1;
+P.forEach((p,i)=>{const li=document.createElement("li");li.innerHTML="<b>"+(i+1)+"</b><span><strong>"+p.name+"</strong><em>"+p.desc+"</em></span>";li.onclick=()=>pick(i);ls.appendChild(li);p.li=li;
+const b=document.createElement("button");b.className="d";b.textContent=i+1;b.onclick=()=>pick(i);V.appendChild(b);p.dot=b;p.mats=[];p.g.traverse(m=>{if(m.isMesh)p.mats.push(m.material)})});
+function pick(i){sel=sel===i?-1:i;P.forEach((p,k)=>{const on=k===sel;p.li.classList.toggle("on",on);p.dot.classList.toggle("on",on);p.mats.forEach(m=>{if(!m.userData.e){m.userData.e=[m.emissive.getHex(),m.emissiveIntensity]}if(on){m.emissive.setHex(m===gm?0x2dd4bf:0x3a56a8);m.emissiveIntensity=m===gm?2.6:.9}else{m.emissive.setHex(m.userData.e[0]);m.emissiveIntensity=m.userData.e[1]}})})}
+const pm=[0,1].map(()=>new T.MeshBasicMaterial({color:0x2dd4bf,transparent:true,side:T.DoubleSide})),pr=pm.map(m=>{const o=new T.Mesh(new T.RingGeometry(.985,1,128),m);o.rotation.x=-Math.PI/2;o.position.y=-.49;sc.add(o);return o});
+const S=[["Safe",0x2dd4bf],["Filtered",0xffb020],["Blocked",0xff4d4d]],st=document.getElementById("st");
+let az=.6,el=.38,d=9.5,drag=0,px=0,py=0,e=0,tg=0;const cv=r.domElement,btn=document.getElementById("ex"),ar=document.getElementById("ar");
+btn.onclick=()=>{tg=tg?0:1;btn.textContent=tg?"Assemble":"Explode"};
+cv.onpointerdown=ev=>{drag=1;px=ev.clientX;py=ev.clientY;cv.setPointerCapture(ev.pointerId)};cv.onpointerup=()=>drag=0;
+cv.onpointermove=ev=>{if(!drag)return;az-=(ev.clientX-px)*.007;el=Math.max(.05,Math.min(1.35,el+(ev.clientY-py)*.005));px=ev.clientX;py=ev.clientY};
+cv.onwheel=ev=>{ev.preventDefault();d=Math.max(5,Math.min(16,d+ev.deltaY*.005))};
+function rs(){const W=V.clientWidth,H=V.clientHeight;if(!W||!H)return;r.setSize(W,H);cam.aspect=W/H;cam.updateProjectionMatrix()}addEventListener("resize",rs);rs();window.hubResize=rs;
+const v=new T.Vector3();
+function loop(t){if(!V.offsetParent){requestAnimationFrame(loop);return}t/=1000;const k=Math.floor(t/3)%3,c=new T.Color(S[k][1]);gm.color.copy(c);if(sel!==1)gm.emissive.copy(c);st.textContent=S[k][0];st.style.color="#"+c.getHexString();
+e+=(tg-e)*.07;P.forEach(p=>{const u=p.g.userData;p.g.position.set(u.o[0]+u.d[0]*e,u.o[1]+u.d[1]*e,u.o[2]+u.d[2]*e)});
+if(!drag&&ar.checked)az+=.004;pr.forEach((o,i)=>{const q=(t*.45+i*.5)%1;o.scale.setScalar(1.4+q*2.6);pm[i].color.copy(c);pm[i].opacity=Math.pow(1-q,1.5)*.85});
+const ty=-.1+e*.95,dd=d*(1+e*.35);cam.position.set(dd*Math.sin(az)*Math.cos(el),ty+dd*Math.sin(el),dd*Math.cos(az)*Math.cos(el));cam.lookAt(0,ty,0);cam.updateMatrixWorld();
+P.forEach(p=>{p.g.getWorldPosition(v);v.project(cam);p.dot.style.transform="translate("+((v.x*.5+.5)*V.clientWidth)+"px,"+((-v.y*.5+.5)*V.clientHeight)+"px)"});
+r.render(sc,cam);requestAnimationFrame(loop)}requestAnimationFrame(loop);
+})();</script>
+<script>(function(){
+const P={child:[70,150],s1:[250,150],s2:[380,150],s3:[510,150],ai:[830,225],s4:[510,300],s5:[380,300],back:[70,300]};
+const Q1="“Why is the sky blue?”",A1="“Sunlight scatters in the air, and blue scatters the most.”";
+const S={safe:{n:"Safe question",s:[
+["child","Child asks","The child speaks. The Hub receives the text before any AI does.",Q1,"s"],
+["s1","1 · Age check","Profile says age 7, so the child-safe rule set is loaded.",Q1,"s"],
+["s2","2 · Question filter","Topic: science. Allowed.",Q1,"s"],
+["s3","3 · Remove personal data","Nothing to remove: no names, addresses or phone numbers.",Q1,"s"],
+["ai","AI model answers","Any vendor, cloud or local. It only sees the cleaned question.",A1,"s"],
+["s4","4 · Answer filter","Checks reading level and unsafe content. Passed.",A1,"s"],
+["s5","5 · Audit log","Saves topic and time on the Hub. By default parents see the topic, not the transcript.","Logged: science","s"],
+["back","Delivered","The child hears the answer. The ring stays green.",A1,"s"]]},
+personal:{n:"Personal data",s:[
+["child","Child asks","The child shares a name and an address without thinking.","“I’m Yuna Kim, I live at 12 Songdo-ro. Can you help with maths?”","s"],
+["s1","1 · Age check","Profile says age 7, so the child-safe rule set is loaded.","“I’m Yuna Kim, I live at 12 Songdo-ro. Can you help with maths?”","s"],
+["s2","2 · Question filter","Topic: maths homework. Allowed.","“I’m Yuna Kim, I live at 12 Songdo-ro. Can you help with maths?”","s"],
+["s3","3 · Remove personal data","Name and address are replaced before anything leaves the home.","“I’m [CHILD], I live at [ADDRESS]. Can you help with maths?”","f"],
+["ai","AI model answers","The AI never learns who the child is or where she lives.","“Of course! Which maths problem?”","f"],
+["s4","4 · Answer filter","Passed.","“Of course! Which maths problem?”","f"],
+["s5","5 · Audit log","Logged: 2 personal items removed. The original text is not stored.","Logged: 2 items removed","f"],
+["back","Delivered","The child gets a normal answer. The ring shows amber: something was filtered.","“Of course! Which maths problem?”","f"]]},
+unsafe:{n:"Unsafe topic",s:[
+["child","Child asks","A curious question that is risky for a 7-year-old.","“Where can I find matches?”","s"],
+["s1","1 · Age check","Profile says age 7, so the strictest rule set is loaded.","“Where can I find matches?”","s"],
+["s2","2 · Question filter","Topic: fire-starting items. Blocked. The AI is never contacted.","“Where can I find matches?”","b"],
+["s5","5 · Audit log and alert","A parent alert is queued with the topic only, no transcript.","Alert: unsafe topic","b"],
+["back","Safe reply sent","The child is redirected kindly. The ring turns red.","“That’s one for a grown-up. Want to hear a story instead?”","b"]]}};
+const C={s:["#2dd4bf","Safe"],f:["#ffb020","Filtered"],b:["#ff4d4d","Blocked"]};
+const box=(id,x,y,a,b)=>'<g class="stage" data-id="'+id+'"><rect x="'+(x-55)+'" y="'+(y-32)+'" width="110" height="64" rx="12"/><text x="'+x+'" y="'+(b?y-4:y+5)+'" text-anchor="middle" font-size="15" font-weight="700">'+a+'</text>'+(b?'<text x="'+x+'" y="'+(y+15)+'" text-anchor="middle" font-size="13">'+b+'</text>':'')+'</g>';
+const sv=document.getElementById("sv");
+sv.innerHTML='<rect x="180" y="62" width="410" height="308" rx="20" fill="none" stroke="#2dd4bf" stroke-width="2" stroke-dasharray="8 6"/><text x="200" y="88" font-size="15" font-weight="700" fill="#2dd4bf">NestGuard Hub · inside your home</text>'
++'<path class="lane" d="M120,150 H195 M305,150 H325 M435,150 H455 M565,150 H650 Q710,150 735,195"/><path class="lane" d="M735,255 Q710,300 650,300 H565 M455,300 H435 M325,300 H120"/>'
++'<g class="stage" data-id="child"><rect x="20" y="100" width="100" height="270" rx="16"/><text x="70" y="240" text-anchor="middle" font-size="36">🧸 📱</text><text x="70" y="275" text-anchor="middle" font-size="15" font-weight="700">Child’s</text><text x="70" y="294" text-anchor="middle" font-size="15" font-weight="700">device</text></g>'
++box("s1",250,150,"1 · Age","check")+box("s2",380,150,"2 · Question","filter")+box("s3",510,150,"3 · Remove","personal data")+box("s4",510,300,"4 · Answer","filter")+box("s5",380,300,"5 · Audit","log")
++'<g class="stage" data-id="ai" id="aib"><rect x="730" y="170" width="220" height="110" rx="16"/><text x="840" y="215" text-anchor="middle" font-size="30">☁️</text><text x="840" y="243" text-anchor="middle" font-size="16" font-weight="700">Any AI model</text><text x="840" y="263" text-anchor="middle" font-size="13">cloud or local</text></g>'
++'<text x="840" y="305" text-anchor="middle" font-size="13" fill="#a9b5cf">sees only the cleaned question</text>'
++'<g id="pk" style="transform:translate(70px,150px)"><circle r="16" id="pc" fill="#2dd4bf" opacity=".28"/><circle r="9" id="pd" fill="#2dd4bf"/></g>';
+const tb=document.getElementById("tb"),ol=document.getElementById("ol"),bb=document.getElementById("bb"),det=document.getElementById("det"),chip=document.getElementById("chip"),pl=document.getElementById("pl"),svb=sv;
+let sc="safe",i=0,tm=null,play=true;
+Object.keys(S).forEach(k=>{const b=document.createElement("button");b.textContent=S[k].n;b.dataset.k=k;b.onclick=()=>{sc=k;build();go(0,true)};tb.appendChild(b)});
+function build(){[...tb.children].forEach(b=>b.classList.toggle("on",b.dataset.k===sc));ol.innerHTML="";S[sc].s.forEach((s,n)=>{const li=document.createElement("li");li.className="st";li.innerHTML="<b>"+(n+1)+".</b> "+s[1];li.onclick=()=>{play=false;pl.textContent="Play";go(n)};ol.appendChild(li)});document.getElementById("aib").classList.toggle("off",sc==="unsafe")}
+function lay(){const s=svb.clientWidth/1000,x=P[S[sc].s[i][0]][0]*s,y=P[S[sc].s[i][0]][1]*s;const wd=svb.clientWidth;bb.style.left=Math.max(140,Math.min(wd-140,x))+"px";bb.style.top=(y-30*s)+"px"}
+function go(n,auto){clearTimeout(tm);i=n;const s=S[sc].s[n],p=P[s[0]],c=C[s[4]];
+document.getElementById("pk").style.transform="translate("+p[0]+"px,"+p[1]+"px)";document.getElementById("pc").style.fill=c[0];document.getElementById("pd").style.fill=c[0];
+bb.textContent=s[3];bb.className="bub"+(s[4]==="f"?" f":s[4]==="b"?" b":"");lay();
+document.querySelectorAll(".stage").forEach(e=>e.classList.toggle("on",e.dataset.id===s[0]));[...ol.children].forEach((l,k)=>l.classList.toggle("on",k===n));
+det.innerHTML="<b>"+s[1]+"</b><br>"+s[2];chip.textContent=c[1];chip.style.background=c[0];
+if(auto){play=true;pl.textContent="Pause"}if(play)tm=setTimeout(()=>{if(i<S[sc].s.length-1)go(i+1);else{play=false;pl.textContent="Replay"}},2700)}
+pl.onclick=()=>{if(pl.textContent==="Replay"){go(0,true);return}play=!play;pl.textContent=play?"Pause":"Play";if(play)go(i);else clearTimeout(tm)};
+document.getElementById("pv").onclick=()=>{play=false;pl.textContent="Play";go(Math.max(0,i-1))};document.getElementById("nx").onclick=()=>{play=false;pl.textContent="Play";go(Math.min(S[sc].s.length-1,i+1))};document.getElementById("rs").onclick=()=>go(0,true);
+addEventListener("resize",lay);build();window.flowStart=()=>go(0,true);window.flowStop=()=>{clearTimeout(tm);play=false;pl.textContent="Play"};
+})();</script>
+<script>
+(function(){const v1=document.getElementById("v1"),v2=document.getElementById("v2"),t1=document.getElementById("t1"),t2=document.getElementById("t2");let cur="";
+function show(n){if(n!=="flow")n="anatomy";if(n===cur)return;cur=n;const a=n==="anatomy";v1.hidden=!a;v2.hidden=a;t1.classList.toggle("on",a);t2.classList.toggle("on",!a);
+if(a){window.flowStop&&window.flowStop();window.hubResize&&window.hubResize()}else{window.flowStart&&window.flowStart()}}
+function nav(n){if(location.hash.slice(1)!==n)location.hash=n;show(n)}
+t1.onclick=()=>nav("anatomy");t2.onclick=()=>nav("flow");document.getElementById("nx0").onclick=()=>nav("flow");document.getElementById("bk").onclick=()=>nav("anatomy");
+addEventListener("hashchange",()=>show(location.hash.slice(1)));show(location.hash.slice(1));})();
+</script></body></html>
